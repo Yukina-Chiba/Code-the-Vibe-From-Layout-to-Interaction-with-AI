@@ -1,0 +1,70 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMIN | Luxe product gallery</title>
+  <!-- separate CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="gallery">
+    <!-- header + premium toggle -->
+    <div class="header-row">
+      <h1 class="logo">✦&nbsp; LUMIN</h1>
+      <div class="toggle-wrapper">
+        <span class="toggle-icon sun" aria-hidden="true">☀️</span>
+        <div class="toggle-track" id="themeToggle" role="switch" tabindex="0" aria-label="Switch between dark and light mode">
+          <div class="toggle-knob" id="toggleKnob">🌙</div>
+        </div>
+        <span class="toggle-icon moon" aria-hidden="true">🌙</span>
+      </div>
+    </div>
+
+    <!-- 3‑card grid with fade-in animation (CSS handles the delays) -->
+    <div class="card-grid">
+      <!-- card 1 – wireless headphone -->
+      <div class="card" data-product="headphone">
+        <div class="image-frame">
+          <span class="product-emoji">🎧</span>
+        </div>
+        <h2>AirPulse Elite</h2>
+        <div class="price">$199</div>
+        <p class="desc">40h battery · active NC · spatial audio</p>
+        <button class="btn">explore</button>
+      </div>
+
+      <!-- card 2 – chronograph watch -->
+      <div class="card" data-product="watch">
+        <div class="image-frame">
+          <span class="product-emoji">⌚</span>
+        </div>
+        <h2>Chronos Zenith</h2>
+        <div class="price">$299</div>
+        <p class="desc">Sapphire glass · ECG · 5‑day battery</p>
+        <button class="btn">explore</button>
+      </div>
+
+      <!-- card 3 – mechanical keyboard -->
+      <div class="card" data-product="keyboard">
+        <div class="image-frame">
+          <span class="product-emoji">⌨️</span>
+        </div>
+        <h2>Flux Master</h2>
+        <div class="price">$149</div>
+        <p class="desc">Low‑profile mechanical · RGB · split ergo</p>
+        <button class="btn">explore</button>
+      </div>
+    </div>
+
+    <!-- subtle footer note (luxury touch) -->
+    <div class="signature">
+      <span>✦</span> timeless design · switch theme <span>✦</span>
+    </div>
+  </main>
+
+  <!-- separate JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
